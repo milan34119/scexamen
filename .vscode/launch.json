@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-SoftwareCraftmanshipApplication<Software-Craftmanship>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.team13.softwarecraftmanship.SoftwareCraftmanshipApplication",
+            "projectName": "Software-Craftmanship",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
